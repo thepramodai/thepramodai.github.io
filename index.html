@@ -222,7 +222,7 @@ dialog::backdrop{background:#000}
 </svg>
 <nav class="nav" id="nav" aria-label="Main"><div class="wrap">
   <a class="me" href="#top">Pramod Yadav</a>
-  <a class="l" href="#work">Work</a><a class="l" href="#services">Services</a><a class="l" href="#about">About</a>
+  <a class="l" href="#ads">Ad videos</a><a class="l" href="#work">Work</a><a class="l" href="#services">Services</a><a class="l" href="#about">About</a>
   <a class="pill go" href="#contact">Start a project</a>
 </div></nav>
 
@@ -232,11 +232,19 @@ dialog::backdrop{background:#000}
     <h1>Video ads for your brand, <em>without the shoot</em></h1>
     <div class="side">
       <p class="lead">I'm Pramod. I make AI videos, UGC and ad films for brands, agencies and creators. I also edit the footage you already have.</p>
-      <div class="acts"><a class="pill cta go" href="#contact">Start a project<svg class="ic" aria-hidden="true"><use href="#i-right"/></svg></a><a class="pill cta" href="#work">See the work<svg class="ic play" aria-hidden="true"><use href="#i-play"/></svg></a></div>
+      <div class="acts"><a class="pill cta go" href="#contact">Start a project<svg class="ic" aria-hidden="true"><use href="#i-right"/></svg></a><a class="pill cta" href="#ads">See the work<svg class="ic play" aria-hidden="true"><use href="#i-play"/></svg></a></div>
     </div>
   </div>
   <div class="wall" id="wall" role="group" aria-label="Clips from my videos"></div>
   <div class="end"></div>
+</section>
+
+<section class="sec k" id="ads" style="padding-top:clamp(56px,7vw,110px);padding-bottom:0">
+  <div class="wrap">
+    <h2>Ad <em>videos</em></h2>
+    <p class="lead" style="margin-top:22px">Sample ads I made for real brands in jewellery, fashion, food, healthcare and more. Tap one to play it with sound.</p>
+    <div class="tiles five" id="adtiles"></div>
+  </div>
 </section>
 
 <section class="sec k" id="work" style="padding-top:clamp(56px,7vw,110px)">
@@ -331,10 +339,10 @@ const A='assets/work/';
 /* Hero clips: v = short clip (.mp4 + .jpg), full = longer video for the player, c = background light, y = crop position */
 const WALL=[
   {v:'supplement',full:'full-supplement',t:'Pre-workout',d:'Supplement UGC ad',c:'#6e5418',y:'25%'},
-  {v:'clip_A',t:'Stridex',d:'Sample sneaker ad',c:'#215a8c',y:'45%'},
+  {v:'hero-moedbuille',full:'ad-moedbuille',t:'Moedbuille',d:'Sample jewellery ad',c:'#7a1822',y:'45%'},
   {v:'train',full:'full-train',t:'Aakhri Train',d:'AI short film',c:'#8a2a1c',y:'30%'},
   {v:'full-gulab',t:'Gulab jamun',d:'Sweet shop, social media',c:'#8a4210',y:'45%'},
-  {v:'clip_C',t:'Soniq Max',d:'Sample headphone ad',c:'#4a5560',y:'50%'}
+  {v:'hero-italian',full:'ad-italian',t:'Italian Shoes Company',d:'Sample boots ad',c:'#5a2430',y:'55%'}
 ];
 const SHOTS=[['A','Stridex sneaker'],['B','Crunch Junction burger'],['C','Soniq Max headphones']];
 const SERVICES=[
@@ -346,22 +354,30 @@ const SERVICES=[
 /* TOP = videos right under the first screen. WORK = lower section, its first line is shown big. Add a video by adding a line. */
 const TOP=[
   {v:'full-hair',t:'Hair growth combo',d:'Beauty and wellness, UGC ad'},
-  {v:'full-luxury',t:'Luxury apartments',d:'Real estate, ad video'},
-  {v:'full-newyear',t:'New Year cake offer',d:'Bakery, offer ad'},
+  {v:'full-gulab',t:'Gulab jamun',d:'Bakery and sweets, social media'},
   {v:'full-murti',t:'Hanuman Raksha Murti',d:'Religious product, UGC ad'},
+  {v:'full-supplement',t:'Pre-workout',d:'Supplement, UGC ad'},
   {v:'full-presenter',t:'Noida Extension homes',d:'Real estate, AI presenter'},
-  {v:'full-poster',t:'Poster to 3D motion',d:'Creator, talking reel with 3D'},
-  {v:'full-notes',t:'ChatGPT study notes',d:'Creator, talking reel with graphics'}
+  {v:'full-farmer',t:'Farmer story',d:'Agriculture, UGC ad'},
+  {v:'full-poster',t:'Poster to 3D motion',d:'Creator, talking reel with 3D'}
+];
+/* ADS = brand sample ads, first section */
+const ADS=[
+  {v:'ad-moedbuille',t:'Moedbuille',d:'Jewellery, bridal set ad'},
+  {v:'ad-gunjan',t:'Gunjan IVF World',d:'Healthcare, emotional ad'},
+  {v:'ad-roqa',t:'ROQA',d:'Bridal wear, lehenga ad'},
+  {v:'ad-italian',t:'Italian Shoes Company',d:'Footwear, boots ad'},
+  {v:'ad-ohboy',t:'Oh Boy Patisserie',d:'Bakery, cake ad'},
+  {v:'ad-threesixty',t:'Three Sixty',d:'Leather bags, laptop bag ad'},
+  {v:'ad-thundertails',t:'Thunder Tails',d:'Pet products, dog hoodie ad'},
+  {v:'ad-suitshim',t:'Suits Him',d:'Menswear, wedding ad'},
+  {v:'ad-amrta',t:'AMRTA',d:'Designer wear, lehenga ad'},
+  {v:'ad-dekor',t:'Dekor Company',d:'Home decor, wall art ad'}
 ];
 const WORK=[
   {v:'full-train',t:'Aakhri Train',d:'A short love and action film set on a railway platform at night. The characters, rain, train and fight are all made with AI.'},
-  {v:'full-supplement',t:'Pre-workout',d:'Supplement, UGC ad'},
-  {v:'full-5saal',t:'5 Saal, 2 Dost',d:'Education, animated ad'},
-  {v:'full-mastery',t:'Mastery Program',d:'Education, course promo reel'},
-  {v:'full-farmer',t:'Farmer story',d:'Agriculture, UGC ad'},
-  {v:'full-gulab',t:'Gulab jamun',d:'Bakery and sweets, social media'},
   {v:'full-murti-ad',t:'Raksha Murti for cars',d:'Religious product, product ad'},
-  {v:'full-tutor',t:'Home tutors',d:'Education, ad video'},
+  {v:'full-5saal',t:'5 Saal, 2 Dost',d:'Education, animated ad'},
   {v:'full-fight',t:'Fight scenes',d:'Creator, AI action reel'},
   {v:'full-talking',t:'Edit by chat',d:'Creator, talking reel'},
   {v:'full-editor',t:'Editor ka bill',d:'Creator, motion graphics reel'}
@@ -434,6 +450,7 @@ watch($('screen'),on=>{scrOn=on;on?play($('screen')):$('screen').pause()});
  $('feat').append(m,el('div',{className:'i'},el('h3',{textContent:w.t}),el('p',{className:'lead',textContent:w.d}),el('button',{type:'button',className:'pill cta',onclick:o},'Watch the film',icon('play'))))}
 const tile=w=>el('button',{type:'button',className:'tile',onclick:()=>openVid(w.v,w.t)},
   el('span',{className:'m'},el('img',{src:A+w.v+'.jpg',alt:'',loading:'lazy'})),el('span',{},el('b',{textContent:w.t}),el('span',{textContent:w.d})));
+$('adtiles').append(...ADS.map(tile));
 $('top7').append(...TOP.map(tile),el('a',{className:'ask',href:'#contact'},el('b',{textContent:'Want one for your brand?'}),el('span',{},'Start a project',icon('right'))));
 $('tiles').append(...WORK.slice(1).map(tile));
 /* words darken while scrolling */
