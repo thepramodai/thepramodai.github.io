@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="hi-Latn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>2D Cartoon Video Course in Hindi | The Pramod AI</title>
+<meta name="description" content="Bina camera, bina chehra dikhaye 2D cartoon video banana seekho. 10 chhote video Hindi mein, workbook, prompts, characters aur sounds ke saath.">
+<meta property="og:title" content="Camera se darr? 2D cartoon banao!">
+<meta property="og:description" content="2D cartoon video course, Hindi mein. 10 video + workbook + prompts.">
+<meta property="og:image" content="https://thepramodai.github.io/2d-course/assets/og.jpg">
+<meta name="theme-color" content="#1d1812">
+<link rel="icon" href="assets/icon.png">
+<link rel="preload" href="assets/montserrat.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="preload" as="image" href="assets/hero.jpg" media="(min-width:701px)"><link rel="preload" as="image" href="assets/hero_m.jpg" media="(max-width:700px)">
+<style>
+@font-face{font-family:Mont;src:url(assets/montserrat.ttf);font-weight:100 900;font-display:swap}
+:root{--ink:#1d1812;--cream:#fff6e2;--gold:#f5c400;--or:#ff7a4d;--or2:#ff9a63;--red:#b3283a;--teal:#1f7a75;--b:3px solid var(--ink);--sh:5px 6px 0 var(--ink)}
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{font:500 17px/1.6 Mont,"Segoe UI",sans-serif;color:var(--ink);background:var(--cream);overflow-x:hidden}
+img,video{max-width:100%;display:block}a{color:inherit}.w{width:min(1120px,100% - 40px);margin:auto}
+h1,h2,h3{line-height:1.08;font-weight:900;letter-spacing:-.02em;text-wrap:balance}h2{font-size:clamp(31px,5vw,50px)}h3{font-size:20px;letter-spacing:-.01em;line-height:1.25}
+section{padding:72px 0}.lead{max-width:60ch;margin-top:14px;font-size:18px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:58px;padding:12px 28px;border:var(--b);border-radius:14px;background:var(--gold);box-shadow:var(--sh);font:900 19px/1.2 Mont,sans-serif;color:var(--ink);text-decoration:none;cursor:pointer;transition:transform .12s,box-shadow .12s;text-align:center}
+.btn:hover{transform:translate(2px,2px);box-shadow:3px 4px 0 var(--ink)}.btn:active{transform:translate(5px,6px);box-shadow:0 0 0 var(--ink)}.btn.p{background:#fff}
+:focus-visible{outline:4px solid #2f6fe0;outline-offset:3px;border-radius:8px}
+.box{background:#fff;border:var(--b);border-radius:20px;box-shadow:var(--sh)}
+.tag{display:inline-block;background:#fff;border:var(--b);border-radius:10px;padding:6px 14px;font-weight:800;font-size:15px;line-height:1.35}
+/* top */
+.top{position:sticky;top:0;z-index:20;background:var(--ink);color:#fff}.top .w{display:flex;align-items:center;justify-content:space-between;gap:12px;height:62px}.top b{font-weight:900;font-size:19px}.top nav{display:flex;gap:26px;font-weight:700;font-size:15px}.top nav a{text-decoration:none;padding:10px 0}.top nav a:hover{color:var(--gold)}
+/* hero */
+.hero{position:relative;padding:44px 0 0;background:var(--or);overflow:hidden;border-bottom:var(--b)}
+.hero:before{content:"";position:absolute;inset:-60%;background:repeating-conic-gradient(from 0deg at 66% 46%,var(--or2) 0 10deg,transparent 10deg 20deg);animation:sp 120s linear infinite}
+@keyframes sp{to{transform:rotate(360deg)}}
+.hero .w{position:relative;display:grid;grid-template-columns:1.02fr 1fr;gap:46px;align-items:center}
+.hero h1{font-size:clamp(43px,6.7vw,80px);color:#fff;margin:18px 0 16px;letter-spacing:-.03em;paint-order:stroke fill;-webkit-text-stroke:clamp(9px,1.3vw,14px) var(--ink);stroke-linejoin:round}.hero h1 span{display:block;color:var(--gold);font-size:1.1em}
+.hero p{font-size:19px;font-weight:600;max-width:34ch}.cta{display:flex;flex-wrap:wrap;gap:16px;margin:24px 0 14px}.hero .small{font-size:15px;max-width:none}
+.screen{position:relative;border:var(--b);border-width:5px;border-radius:24px;overflow:hidden;background:var(--ink);box-shadow:9px 10px 0 var(--ink)}.screen{max-width:350px;margin:auto}.screen .play{place-items:end center;align-items:end;padding-bottom:26px}.screen video{width:100%;aspect-ratio:9/16;object-fit:cover;display:block}.screen+.cap{text-align:center;margin:18px auto 0}
+.play{position:absolute;inset:0;width:100%;border:0;background:transparent;cursor:pointer;display:grid;place-items:center}.play i{width:86px;height:86px;border-radius:50%;background:var(--gold);border:4px solid var(--ink);display:grid;place-items:center;transition:transform .15s}.play:hover i{transform:scale(1.07)}.play i:after,.ic:after{content:"";border-left:26px solid var(--ink);border-block:16px solid transparent;margin-left:7px}
+.cap{margin-top:16px;font-weight:700;font-size:16px;text-align:center}
+.strip{position:relative;margin-top:44px;padding:20px 0;background:var(--ink);overflow:hidden}.run{display:flex;gap:16px;width:max-content;animation:mv 46s linear infinite}.strip:hover .run{animation-play-state:paused}@keyframes mv{to{transform:translateX(-50%)}}.run img{width:150px;aspect-ratio:9/16;object-fit:cover;border-radius:12px;border:3px solid #fff}
+/* cover hero */
+.h2d{border-bottom:var(--b);background:var(--ink)}.h2d .art{position:relative;aspect-ratio:1920/830;background:url(assets/hero.jpg) top/cover;color:#fff;text-transform:uppercase;font-size:5.5vw;line-height:1.12;letter-spacing:-.025em;text-wrap:nowrap;paint-order:stroke fill;-webkit-text-stroke:1.15vw var(--ink);stroke-linejoin:round;filter:none}
+.art em{font-style:normal}.art span{position:absolute;filter:drop-shadow(0 .45vw 0 var(--ink))}.art .l{left:2.8%;top:4.5%}.art .l em{display:block;color:#8fd6ff;font-size:1.32em;line-height:1}.art .r{left:55.7%;top:3.6%}.art .r em{display:block;color:#ffd21f}
+.offer{background:var(--gold);border-top:var(--b)}.offer .w{display:flex;align-items:center;gap:26px;min-height:128px;padding:14px 0}.offer p{flex:1;font-size:19px;line-height:1.4;font-weight:600}.offer p b{display:block;font-weight:900}
+.burst{flex:none;width:124px;height:124px;margin:-52px 0 -8px;display:grid;place-content:center;text-align:center;background:#e3172c;color:#fff;font-weight:900;font-size:22px;line-height:1;transform:rotate(-8deg);clip-path:polygon(50% 0,59% 9%,71% 5%,77% 16%,89% 17%,90% 29%,100% 36%,95% 47%,100% 59%,91% 67%,91% 79%,79% 82%,74% 94%,62% 91%,52% 100%,42% 92%,30% 96%,24% 85%,11% 83%,10% 71%,0 64%,5% 53%,0 41%,9% 33%,9% 21%,21% 18%,26% 6%,38% 9%)}.burst b{display:block;font-size:36px;letter-spacing:-.05em}
+.pr{display:flex;align-items:center;gap:14px;font-weight:800;font-size:15px;line-height:1.2}.pr s{display:block;font-size:30px;font-weight:900;text-decoration-color:#e3172c;text-decoration-thickness:4px}.pr strong{font-size:88px;font-weight:900;line-height:.9;letter-spacing:-.06em}.btn.k{background:var(--ink);color:#fff;box-shadow:5px 6px 0 #fff;border-color:var(--ink)}.btn.k:hover{box-shadow:3px 4px 0 #fff}
+.hero h2{color:#fff;font-size:clamp(38px,5.4vw,66px);margin-bottom:18px;paint-order:stroke fill;-webkit-text-stroke:clamp(8px,1.1vw,12px) var(--ink);stroke-linejoin:round}
+/* dikkat */
+.ban{margin-top:30px;border:var(--b);border-radius:22px;box-shadow:var(--sh);background:#2a1b52 url(assets/drawing.jpg) right center/cover;color:#fff;aspect-ratio:1920/860;display:flex;overflow:hidden}.ban>div{width:43%;padding:4% 0 0 4%}.ban h3{font-size:clamp(30px,4.6vw,56px);line-height:1.04;font-weight:900;letter-spacing:-.025em;margin-bottom:14px}.ban p{font-size:clamp(17px,1.6vw,19px);font-weight:600;line-height:1.5;margin-bottom:16px}.ban .tag{color:var(--ink)}.ban.ph{background-image:url(assets/phone.jpg);background-color:#12203d}.ban.ph>div{width:30%}.ban.ph h3{font-size:clamp(28px,3.7vw,43px)}
+.mini{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:30px}.mini .box{padding:24px}.mini h3{font-size:23px}.mini p{margin:8px 0 16px}.mini .tag,.ban .tag{background:var(--gold);font-size:14px;padding:4px 12px}.note{margin-top:22px;font-size:15px;font-weight:600}
+.bar{transition:transform .25s}.bar.off{transform:translateY(110%)}
+/* price */
+.price{display:grid;grid-template-columns:1fr 1.15fr;overflow:hidden}.price>div{padding:34px}.price .l{background:var(--gold);border-right:var(--b);text-align:center;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:12px}.rs{font-weight:900;font-size:clamp(82px,12vw,128px);line-height:.95;letter-spacing:-.05em}.tick{list-style:none;padding:0;display:grid;gap:12px}.tick li{padding-left:40px;position:relative;font-weight:600}.tick li:before{content:"";position:absolute;left:0;top:1px;width:26px;height:26px;border-radius:50%;background:#3e9b52;border:2.5px solid var(--ink)}.tick li:after{content:"";position:absolute;left:9px;top:6px;width:8px;height:13px;border:solid #fff;border-width:0 3.5px 3.5px 0;transform:rotate(42deg)}
+/* samples */
+.grid{display:grid;grid-template-columns:repeat(5,1fr);gap:22px;margin-top:34px}.s{display:flex;flex-direction:column;padding:0;text-align:left;font:inherit;color:inherit;cursor:pointer;overflow:hidden;transition:transform .15s}.s:hover{transform:translateY(-4px)}.s .v{position:relative;border-bottom:var(--b)}.s img{width:100%;aspect-ratio:9/16;object-fit:cover}.ic{position:absolute;right:10px;bottom:10px;width:46px;height:46px;border-radius:50%;background:var(--gold);border:3px solid var(--ink);display:grid;place-items:center}.ic:after{border-left-width:14px;border-block-width:9px;margin-left:4px}.s b{display:block;padding:12px 14px 2px;font-weight:800;font-size:17px;line-height:1.3}.s small{display:block;padding:0 14px 14px;font-size:14.5px}
+.blue{background:#2b2f6b;color:#fff;border-block:var(--b)}.blue .box{color:var(--ink)}
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(5,1fr);gap:18px;margin-top:34px;counter-reset:a}.steps .box{padding:20px 18px 22px}.steps .box:before{counter-increment:a;content:counter(a);display:grid;place-items:center;width:44px;height:44px;border:var(--b);border-radius:12px;background:var(--c);font-weight:900;font-size:21px;margin-bottom:14px}.steps p{font-size:15.5px;margin-top:6px;line-height:1.5}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:34px}.two .box{padding:28px}.two h3{font-size:26px;margin:14px 0 12px}
+/* list */
+.list{margin-top:32px;display:grid;gap:12px}details{overflow:hidden;box-shadow:none!important;border-radius:16px!important}summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:16px;padding:15px 18px;font-weight:800;font-size:18px;line-height:1.3;min-height:60px}summary::-webkit-details-marker{display:none}summary .n{flex:none;width:44px;height:44px;border:var(--b);border-radius:12px;background:var(--c,var(--gold));display:grid;place-items:center;font-weight:900}summary .t{margin-left:auto;font-weight:700;font-size:15px;font-variant-numeric:tabular-nums;white-space:nowrap}summary:after{content:"+";font-weight:900;font-size:26px;line-height:1;width:22px;text-align:center;flex:none}details[open] summary:after{content:"\2212"}details p{padding:0 18px 18px 78px}.faq details p{padding-left:18px}.faq summary:after{margin-left:auto}
+/* bonus */
+.bonus{display:grid;grid-template-columns:repeat(6,1fr);gap:22px;margin-top:34px}.bonus .box{padding:22px;grid-column:span 2;display:flex;flex-direction:column}.bonus .big{grid-column:span 3}.bonus .pic{height:210px;border-radius:12px;border:var(--b);margin-bottom:18px;overflow:hidden;display:flex;justify-content:center;align-items:flex-end;background:var(--c)}.bonus p{font-size:16px;margin-top:6px}.pages{gap:14px;align-items:flex-start!important;padding-top:20px}.pages img{width:30%;border:2.5px solid var(--ink);border-radius:6px}.ch img{height:200px;width:auto}.wave{align-items:center!important;gap:7px}.wave i{width:11px;border-radius:6px;background:var(--ink)}.pt{align-items:center!important;padding:16px}.pt code{font:600 15px/1.5 Consolas,monospace;background:#fff;border:2.5px solid var(--ink);border-radius:10px;padding:12px}.pt.hk{font-weight:900;font-size:22px;line-height:1.25;text-align:center}
+.me{display:grid;grid-template-columns:260px 1fr;gap:40px;align-items:center}.me img{height:auto;aspect-ratio:1;object-fit:cover;border-radius:20px;border:var(--b);box-shadow:var(--sh);width:260px}
+.last{background:var(--gold);border-top:var(--b);text-align:center;padding:76px 0}.last h2{font-size:clamp(36px,6.4vw,68px);margin-bottom:26px}
+footer{background:var(--ink);color:#fff;padding:36px 0 130px;font-size:15px}footer nav{display:flex;flex-wrap:wrap;gap:4px 22px;margin-bottom:16px}footer nav a{padding:8px 0}footer p{max-width:78ch;opacity:.86;margin-top:8px}
+.bar{position:fixed;inset:auto 0 0;z-index:30;background:#fff;border-top:var(--b);padding:11px max(18px,calc(50% - 560px));display:flex;align-items:center;justify-content:space-between;gap:16px}.bar div{line-height:1.2;font-weight:700;font-size:14px}.bar strong{font-weight:900;font-size:27px;display:block;letter-spacing:-.03em}.bar .btn{min-height:52px;box-shadow:3px 4px 0 var(--ink);font-size:17px;padding:10px 24px}
+.bar .btn{white-space:nowrap;flex:none}.last .btn{vertical-align:middle}.wf{transition:opacity .2s}.wf.off{opacity:0;pointer-events:none;visibility:hidden}.btn.wa{background:#14733f;color:#fff;gap:10px;margin:0 0 0 16px}.wf{position:fixed;right:18px;bottom:96px;z-index:29;display:flex;align-items:center;gap:8px;min-height:56px;padding:10px 18px 10px 14px;border:var(--b);border-radius:30px;background:#14733f;color:#fff;font-weight:800;font-size:16px;text-decoration:none;box-shadow:3px 4px 0 var(--ink)}.wf:hover{background:#0f5c32}@media(max-width:560px){.btn.wa{margin:16px 0 0;width:100%}.last .btn{width:100%}.wf span{display:none}.wf{padding:10px;width:58px;height:58px;justify-content:center;right:12px;bottom:88px}}
+dialog{border:5px solid var(--ink);border-radius:22px;padding:0;width:min(460px,94vw);background:var(--ink);color:#fff;margin:auto}dialog::backdrop{background:#1d1812d9}dialog video{display:block;height:min(78vh,760px);max-width:100%;aspect-ratio:9/16;margin:auto;background:#000}dialog form{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 16px;font-weight:800}dialog button{font:800 16px Mont,sans-serif;min-height:46px;border:0;border-radius:10px;padding:8px 20px;background:var(--gold);cursor:pointer}
+@media(max-width:900px){.hero .w{grid-template-columns:1fr;gap:30px}.hero:before{background:repeating-conic-gradient(from 0deg at 50% 60%,var(--or2) 0 10deg,transparent 10deg 20deg)}.top nav{display:none}.grid{grid-template-columns:1fr 1fr;gap:14px}.steps{grid-template-columns:1fr 1fr}.two,.price{grid-template-columns:1fr}.price .l{border-right:0;border-bottom:var(--b)}.bonus .box,.bonus .big{grid-column:span 6}.me{grid-template-columns:1fr;gap:26px}}
+@media(max-width:560px){section{padding:54px 0}.hero{padding-top:28px}.hero p{font-size:18px}.steps{grid-template-columns:1fr}.steps .box{display:grid;grid-template-columns:44px 1fr;column-gap:16px}.steps .box:before{grid-row:span 2;margin:0}.s b{font-size:15.5px;padding:10px 11px 2px}.s small{padding:0 11px 12px;font-size:13.5px}.cta .btn{width:100%}.price>div,.two .box{padding:24px 20px}.run img{width:124px}details p{padding-left:18px}.me img{width:190px}.play i{width:70px;height:70px}summary{font-size:16.5px;gap:12px;padding:12px 14px}.bonus .pic{height:190px}.ch img{height:150px}}
+@media(max-width:1000px){.ban{aspect-ratio:auto;display:block;background:#2a1b52}.ban.ph{background:#12203d}.ban>div,.ban.ph>div{width:auto;padding:26px 22px 22px}.ban:after{content:"";display:block;aspect-ratio:800/760;max-height:560px;width:100%;background:url(assets/drawing_m.jpg) center/cover}.ban.ph:after{aspect-ratio:1130/860;background-image:url(assets/phone_m.jpg)}.ban h3,.ban.ph h3{font-size:34px}.ban p{font-size:17px}.mini{grid-template-columns:1fr;gap:16px}.offer .w{flex-wrap:wrap;gap:14px 22px;padding:20px 0 22px}.offer p{flex:1 1 60%}}
+@media(max-width:700px){.h2d .art{aspect-ratio:1080/1090;background-image:url(assets/hero_m.jpg);font-size:9.3vw;-webkit-text-stroke-width:2vw}.art span{filter:drop-shadow(0 .8vw 0 var(--ink));width:100%;text-align:center}.art .l{left:0;top:2%}.art .l em{display:inline;font-size:1em}.art .r{left:0;top:46.2%;font-size:7.8vw}.art .r em{display:inline}.offer p{font-size:17px;flex-basis:calc(100% - 140px)}.burst{width:108px;height:108px;margin:-44px 0 0;font-size:19px}.burst b{font-size:31px}.pr{flex:1}.pr strong{font-size:80px}.offer .btn{width:100%}}
+@media(prefers-reduced-motion:reduce){*,*:before{animation:none!important;transition:none!important}html{scroll-behavior:auto}.strip{overflow-x:auto}}
+</style>
+</head>
+<body>
+<header class="top"><div class="w"><b>The Pramod AI</b><nav><a href="#namoone">Samples</a><a href="#daam">Price</a><a href="#video">Curriculum</a><a href="#bonus">Bonuses</a><a href="#sawaal">FAQs</a></nav></div></header>
+<main>
+<div class="h2d">
+  <h1 class="art"><span class="l">Camera se <em>darr?</em></span> <span class="r"><em>2D cartoon</em> banao!</span></h1>
+  <div class="offer" id="offer"><div class="w"><span class="burst"><b>67%</b>OFF</span>
+    <p>Bina camera, bina chehra dikhaye video banana seekho. <b>10 chhote video, poore Hindi mein.</b></p>
+    <div class="pr"><span>Launch offer<s>₹299</s></span><strong>₹99</strong></div>
+    <a class="btn k" data-buy href="#daam">Enroll Now</a></div></div>
+</div>
+
+<div class="hero" id="dekho">
+  <div class="w">
+    <div><h2>Pehle ek kahani dekh lo.</h2>
+      <p>Isme na camera hai, na kisi ka chehra. Aap aisi hi kahani banana seekhoge: idea se upload tak.</p>
+      <div class="cta"><a class="btn p" href="#namoone">Watch Samples</a></div></div>
+    <div><div class="screen"><video id="tz" src="assets/r_papa.mp4" poster="assets/r_papa.jpg" preload="none" playsinline></video><button class="play" id="tzb" aria-label="Papa ki cycle video chalao"><i></i></button></div>
+      <p class="cap" style="max-width:none">Papa ki cycle, 24 second, awaaz ke saath</p></div>
+  </div>
+  <div class="strip" aria-hidden="true"><div class="run" id="run"></div></div>
+</div>
+
+<section id="dikkat"><div class="w"><h2>Aapko kya rok raha hai?</h2>
+  <div class="ban dr"><div><h3>Drawing nahi aati?</h3><p>Kaagaz par tedha aadmi bana lete ho? Bas itna hi kaafi hai. Character likhkar banta hai, haath se nahi.</p><span class="tag">Video 6</span></div></div>
+  <div class="ban ph"><div><h3>Mehnga laptop nahi hai?</h3><p>Phone aur internet se kaam chal jata hai. Google Flow roz 50 credit free deta hai.</p><span class="tag">Video 7</span></div></div>
+  <div class="mini"><div class="box"><h3>Idea nahi aata?</h3><p>50 taiyaar hook milte hain. Ek chuno, apni baat bharo.</p><span class="tag">Video 3</span></div>
+  <div class="box"><h3>Editing se darr?</h3><p>5 kadam hain, har baar wahi kram. Phone ka editing app kaafi hai.</p><span class="tag">Video 9</span></div>
+  <div class="box"><h3>Apni awaaz pasand nahi?</h3><p>Phone se saaf recording ka tareeka hai. Nahi to AI awaaz bhi chalegi.</p><span class="tag">Video 5</span></div></div>
+  <p class="note">Ye rangeen tasveerein Google Flow mein bani hain. Wahi tool jo Video 7 mein sikhaya hai.</p></div></section>
+
+<section id="namoone" class="blue"><div class="w"><h2>10 sample videos</h2><p class="lead">Kisi par bhi tap karo, awaaz ke saath chalega. 10 alag style, 10 alag topic.</p><div class="grid" id="grid"></div><p class="note">In video ki tasveerein Google Flow se, awaaz ElevenLabs se, aur hilna-dulna Claude Code se bana hai.</p></div></section>
+
+<section id="daam"><div class="w"><h2 style="margin-bottom:30px">Ye sab, ek pizza se bhi kam mein.</h2><div class="box price">
+  <div class="l"><span class="tag">First 100 students</span><div style="font-weight:900;font-size:26px;line-height:1"><s style="text-decoration-color:#e3172c;text-decoration-thickness:4px">₹299</s> <span style="background:#e3172c;color:#fff;border-radius:8px;padding:5px 11px;font-size:20px">67% OFF</span></div><div class="rs">₹99</div><b>One-time payment. 100 ke baad ₹299.</b><a class="btn p" data-buy href="#daam">Buy Now</a></div>
+  <div><h3 style="font-size:26px;margin-bottom:18px">What you get</h3><ul class="tick"><li>10 video, Hindi mein, kul 20 minute</li><li>27 page ki workbook (PDF)</li><li>27 copy-paste prompt aur 50 hook</li><li>3 taiyaar character, 18 pose</li><li>24 sound effect aur 1 background music</li><li>Free tools wala raasta, aur Claude Code wala bhi</li></ul></div>
+</div></div></section>
+
+<section><div class="w"><h2>Har video, bas 5 hisse</h2><p class="lead">Ek waqt par ek hi kaam. Isliye dimaag par bojh nahi padta.</p>
+<div class="steps"><div class="box" style="--c:#f9b233"><h3>Idea</h3><p>Ek sawaal jis par ungli ruk jaye.</p></div><div class="box" style="--c:#ef7d5a"><h3>Script</h3><p>45 second, 4 hisse, ghar wali Hindi.</p></div><div class="box" style="--c:#58b0a8"><h3>Awaaz</h3><p>Apni ya AI ki. Studio nahi chahiye.</p></div><div class="box" style="--c:#7c9be0"><h3>Animation</h3><p>Pehle photo, phir wahi photo chalti hai.</p></div><div class="box" style="--c:#c987c6"><h3>Edit</h3><p>Sound, music, caption, aur upload.</p></div></div></div></section>
+
+<section style="background:#cdebe6;border-block:var(--b)"><div class="w"><h2>Do raaste. Jeb dekhkar chuno.</h2>
+<div class="two"><div class="box"><span class="tag" style="background:#3e9b52;color:#fff">₹0 / month</span><h3>Free raasta</h3><ul class="tick"><li>Phone aur internet kaafi hai</li><li>Google Flow roz 50 credit free deta hai, yaani 8 second ke 5 clip</li><li>Awaaz apne phone se</li><li>Mehnat thodi zyada, 45 second ke video mein 2 din</li></ul></div>
+<div class="box"><span class="tag" style="background:var(--gold)">About ₹2,400 / month</span><h3>Claude Code raasta</h3><ul class="tick"><li>Computer aur Claude ka Pro plan chahiye</li><li>Aap likhkar batao, video wo banata hai</li><li>Is course ke cartoon video bhi isi se bane hain</li><li>Mehnat kam, par jaanch aapki</li></ul></div></div>
+<p class="lead" style="font-weight:700">Meri salaah: pehle free mein 2 video banao. Maza aaye, tab paisa lagana.</p></div></section>
+
+<section id="video"><div class="w"><h2>Course Curriculum: 10 videos</h2><p class="lead">Lamba lecture nahi. 2 minute dekho, phir banao. Har video ke baad ek kaam poora.</p><div class="list" id="list"></div></div></section>
+
+<section id="bonus" style="background:#ffe3a1;border-block:var(--b)"><div class="w"><h2>Bonuses included</h2><p class="lead">Taaki khaali page dekhkar baithna na pade.</p>
+<div class="bonus"><div class="box big"><div class="pic pages" style="--c:#ff9a63"><img src="assets/wb1.jpg" alt="Workbook ka cover" loading="lazy"><img src="assets/wb2.jpg" alt="Workbook ka hook page" loading="lazy"><img src="assets/wb3.jpg" alt="Workbook ka planner" loading="lazy"></div><h3>27 page ki workbook</h3><p>Checklist, script sheet, 2 din ka credit planner, 10 video ka planner, aur atak jao to ilaaj.</p></div>
+<div class="box big"><div class="pic ch" style="--c:#d5e0fb"><img src="assets/bunty.png" alt="Bunty, chashme wala character" loading="lazy"><img src="assets/chacha.png" alt="Chacha ji, gamche aur moochh wale" loading="lazy"><img src="assets/sunita.png" alt="Sunita aunty, pile dupatte wali" loading="lazy"></div><h3>3 taiyaar character</h3><p>Har ek ke 6 pose, bina background ke. Practice ke liye seedha video mein rakho.</p></div>
+<div class="box"><div class="pic pt" style="--c:#cdebe6"><code>The train moves forward slowly. Smoke rises. Camera stays still.</code></div><h3>27 copy-paste prompt</h3><p>Button dabao, copy karo, apni baat bharo.</p></div>
+<div class="box"><div class="pic pt hk" style="--c:#f0d8ee">Pen ke dhakkan mein chhed kyun hota hai?</div><h3>50 Hindi hook</h3><p>5 tareeke, har ek ke 10. Ab dimaag khaali nahi rahega.</p></div>
+<div class="box"><div class="pic wave" style="--c:#ffd2c0" id="wave"></div><h3>25 sound</h3><p>Train, baarish, cooker ki seeti, kutta. Hamare banaye hue, apne video mein lagao.</p></div></div></div></section>
+
+<section><div class="w"><div class="two" style="margin-top:0"><div class="box"><h3 style="margin-top:0">This course is for you, agar</h3><ul class="tick"><li>Camera ke saamne awaaz atak jaati hai</li><li>Video banana hai par editing nahi aati</li><li>Bachchon, padhai ya dukaan ke liye kahani wale video chahiye</li><li>Pehle kam paise mein aazmana hai</li></ul></div>
+<div class="box" style="background:#ffd2c0"><h3 style="margin-top:0">Not for you, agar</h3><p style="font-weight:600">Aapko raaton raat views ya kamaai ka vaada chahiye. Wo hum nahi karte.</p><p style="margin-top:14px;font-weight:600">Aap sirf dekhna chahte ho, banana nahi.</p><p style="margin-top:14px;font-weight:600">Aapko cinema wali lambi film banani hai. Yahan chhoti reels aur Shorts sikhayi hain.</p></div></div></div></section>
+
+<section style="padding-top:0"><div class="w me"><img src="assets/pramod.jpg" alt="Pramod, The Pramod AI" width="400" height="400" loading="lazy"><div><span class="tag">Your instructor</span><h2 style="font-size:clamp(28px,4vw,40px);margin-top:14px">Hi, I’m Pramod</h2><p class="lead">I run The Pramod AI on Instagram, where I explain AI tools in simple Hindi. This course has only what actually worked while making these videos, and the mistakes too, so you can skip them.</p><p style="margin-top:16px;font-weight:800"><a href="https://www.instagram.com/thepramod.ai/" rel="noopener">See my work on Instagram: @thepramod.ai</a></p></div></div></section>
+
+<section id="sawaal" class="faq" style="padding-top:0"><div class="w"><h2>Frequently Asked Questions</h2><div class="list">
+<details class="box"><summary>Sirf phone se ho jayega?</summary><p>Haan, free raasta phone par chalta hai. Claude Code wale raaste ke liye computer chahiye.</p></details>
+<details class="box"><summary>Tool ke alag paise lagenge?</summary><p>Free raaste mein nahi. Google Flow, ChatGPT aur editing app ke free plan se kaam chal jata hai. Claude Code ya kamaai wale video ke liye AI awaaz leni ho, to unka paisa alag hai aur course ke ₹99 mein shaamil nahi.</p></details>
+<details class="box"><summary>Drawing nahi aati, chalega?</summary><p>Haan. Character likhkar banwaya jaata hai. Aapko bas batana hai ki wo kaisa dikhta hai.</p></details>
+<details class="box"><summary>Kya mera video bilkul aapke jaisa banega?</summary><p>Tareeka wahi milega. Nateeja aapke idea, awaaz aur mehnat par hai. AI tool kabhi kabhi galat clip bhi deta hai, use kaise pakadna hai ye Video 7 mein hai.</p></details>
+<details class="box"><summary>Kitni kamaai hogi?</summary><p>Iska koi vaada nahi. Course ye sikhata hai ki video kaise bane, aur Video 10 mein YouTube ke wo niyam hain jinse kamaai ruk sakti hai.</p></details>
+<details class="box"><summary>Google Flow kaun chala sakta hai?</summary><p>18 saal ya usse zyada umar aur ek Google account chahiye. Free limit aur niyam Google badal sakta hai.</p></details>
+<details class="box"><summary>Payment ke baad course kaise milega?</summary><p>Payment karte waqt jo email likhoge, usi par login ka mail aata hai. Password banao aur course khul jayega. Mail na dikhe to Spam dekho. 24 ghante mein na mile to WhatsApp par message karo.</p></details>
+<details class="box"><summary>Paise wapas milenge?</summary><p>Niyam <a href="refund/">refund wale page</a> par likhe hain. Lene se pehle padh lo, aur upar wale sample video bhi dekh lo.</p></details>
+</div></div></section>
+
+<section class="last"><div class="w"><h2>Pehla cartoon aaj bana lo.</h2><a class="btn p" data-buy href="#daam">Start Now for ₹99</a><a class="btn wa" data-wa href="contact/" target="_blank" rel="noopener"><svg viewBox="0 0 32 32" width="30" height="30" aria-hidden="true"><path fill="#fff" d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3zm0 23.6c-2 0-3.900-.6-5.500-1.500l-.4-.2-3.900 1 1-3.800-.300-.4A10.600 10.600 0 1 1 16 26.600z"/><path fill="#fff" d="M21.900 18.900c-.3-.2-1.900-1-2.200-1.100-.3-.1-.5-.2-.7.200l-1 1.200c-.2.2-.4.200-.7.100-1.900-1-3.200-1.700-4.400-3.900-.3-.6.300-.500.900-1.700.1-.2 0-.4 0-.6l-1-2.400c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.100-.9.400-1.100 1.200-1.500 2.700-.6 4.700 1.600 3.500 4.300 6 8.100 7.200 1.900.6 3.400-.3 3.900-1.700.2-.6.300-1.200.200-1.300-.1-.2-.3-.300-.300-.300z"/></svg> Chat on WhatsApp</a></div></section>
+</main>
+<footer><div class="w"><nav><a href="about/">About</a><a href="contact/">Contact</a><a href="privacy/">Privacy</a><a href="refund/">Refund</a><a href="shipping/">Delivery</a><a href="terms/">Terms</a></nav><p>Digital course hai, ghar par koi saamaan nahi aata. Nateeje, views ya kamaai ki guarantee nahi hai.</p><p>Ye ek independent course hai. Not affiliated with or endorsed by Anthropic, Google, OpenAI or ElevenLabs.</p><p>© 2026 The Pramod AI</p></div></footer>
+<a class="wf" data-wa href="contact/" target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><svg viewBox="0 0 32 32" width="30" height="30" aria-hidden="true"><path fill="#fff" d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3zm0 23.6c-2 0-3.900-.6-5.500-1.500l-.4-.2-3.900 1 1-3.800-.300-.4A10.600 10.600 0 1 1 16 26.600z"/><path fill="#fff" d="M21.900 18.900c-.3-.2-1.900-1-2.200-1.100-.3-.1-.5-.2-.7.200l-1 1.200c-.2.2-.4.200-.7.100-1.900-1-3.200-1.700-4.400-3.900-.3-.6.300-.500.900-1.700.1-.2 0-.4 0-.6l-1-2.400c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.100-.9.400-1.100 1.200-1.500 2.700-.6 4.700 1.600 3.500 4.300 6 8.100 7.200 1.900.6 3.400-.3 3.900-1.700.2-.6.300-1.200.200-1.300-.1-.2-.3-.300-.300-.300z"/></svg><span>WhatsApp</span></a>
+<div class="bar"><div><strong>₹99</strong>First 100 students, then ₹299</div><a class="btn" data-buy href="#daam">Buy Now</a></div>
+<dialog id="dg"><video controls playsinline></video><form method="dialog"><span></span><button>Close</button></form></dialog>
+<script>
+/* ===== Sirf ye 2 line badalni hain ===== */
+const PAYMENT_LINK = "";              // yahan systeme.io ke order page ka link daalo
+const WHATSAPP = "918960602031";      // country code ke saath, bina +
+/* ======================================= */
+const $=(s,r=document)=>r.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+$$("[data-buy]").forEach(a=>{if(PAYMENT_LINK)a.href=PAYMENT_LINK});
+$$("[data-wa]").forEach(a=>{if(WHATSAPP)a.href="https://wa.me/"+WHATSAPP+"?text="+encodeURIComponent("2D cartoon course ke baare mein poochna hai")});
+const S=[["r_papa","Papa ki cycle","Emotional story"],["r_jasoos","Chor kaun?","Mystery riddle"],["r_lift","Girti lift","Survival facts"],["r_dabba","Neela dabba","Comedy"],["r_bhoot","Maa ka call","Horror"],["r_pyaar","Dadi ki chitthi","Love story"],["r_katha","Neelkanth","Mythology"],["r_beej","Chidiya aur haathi","Kids story"],["r_chai","Do chaiwale","Business lesson"],["r_ad","Phataak soda","Product ad (demo brand)"]];
+$("#grid").innerHTML=S.map(([f,t,s],i)=>`<button class="box s" data-i="${i}"><span class="v" style="display:block"><img src="assets/${f}.jpg" alt="" loading="lazy"><span class="ic"></span></span><b>${t}</b><small>${s}</small></button>`).join("");
+$("#run").innerHTML=[...S,...S].map(([f])=>`<img src="assets/${f}.jpg" alt="">`).join("");
+const dg=$("#dg"),dv=$("video",dg);$$(".s").forEach(b=>b.onclick=()=>{const [f,t]=S[b.dataset.i];tz.pause();dv.src=`assets/${f}.mp4`;$("span",dg).textContent=t;dg.showModal();dv.play().catch(()=>{})});
+dg.onclose=()=>{dv.pause();dv.removeAttribute("src");dv.load()};dg.onclick=e=>{if(e.target===dg)dg.close()};
+const tz=$("#tz"),tb=$("#tzb");tb.onclick=()=>{tb.hidden=true;tb.style.display="none";tz.controls=true;tz.play().catch(()=>{})};
+const L=[["Shuruaat aur result","2:54","Pehle ek poori kahani dekho, phir uske 5 hisse kholkar samjho."],["Setup, kharcha aur limit","2:05","Sirf 4 cheezen chahiye. Free mein kitna milta hai, aur paisa kab lagana hai."],["Idea aur hook","2:12","Idea dhoondhne ke 5 tareeke, aur pehle 3 second ki line."],["Script","1:53","4 hisson wali 45 second ki kahani. AI ki kitaabi Hindi ko ghar ki Hindi banana."],["Awaaz","1:48","Phone se saaf recording, aur AI awaaz ke niyam."],["Character","1:53","Gol sir se shuru. Character ko lock karna, taaki har scene mein wahi rahe."],["Google Flow, free animation","1:53","Pehle photo, phir video. Credit bachane ka tareeka, asli screen par."],["Claude Code","1:54","Likhkar video banwana, aur galti theek karwana."],["Edit, sound aur export","1:42","5 kadam ka edit, sahi sound, aur bhejne se pehle 3 jaanch."],["Upload, kamaai aur dikkatein","1:49","Title, cover, YouTube ke niyam, aur aam gadbad ka ilaaj."]],K=["#f9b233","#ef7d5a","#58b0a8","#7c9be0","#c987c6"];
+$("#list").innerHTML=L.map(([t,d,p],i)=>`<details class="box"><summary style="--c:${K[i%5]}"><span class="n">${i+1}</span>${t}<span class="t">${d}</span></summary><p>${p}</p></details>`).join("");
+const bar=$(".bar");if("IntersectionObserver"in window)new IntersectionObserver(e=>{bar.classList.toggle("off",e[0].isIntersecting);$(".wf").classList.toggle("off",e[0].isIntersecting)}).observe($("#offer"));
+$("#wave").innerHTML=[34,70,110,58,140,92,46,120,76,150,64,100,38,84].map(h=>`<i style="height:${h}px"></i>`).join("");
+</script>
+</body></html>
